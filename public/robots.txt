@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://example.com/sitemap.xml
+Sitemap: https://bharathipriyasakthi02-hue.github.io/speech-and-voice-therapy/sitemap.xml
